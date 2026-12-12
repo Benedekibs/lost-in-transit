@@ -1,0 +1,9 @@
+# Python 3.10+. Google Colab provides all of these by default except shap.
+# Exact versions used for the final results will be recorded here at the end of the project.
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+scipy>=1.11
+scikit-learn>=1.5
+shap>=0.44
+joblib>=1.3
