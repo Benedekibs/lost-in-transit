@@ -17,7 +17,7 @@ The work combines descriptive and statistical analysis with classification model
 - 57.3% of the 62,897 non-cancelled orders were shipped later than promised.
 - Lateness depends on the shipping service, not on geography. After controlling for the service, no market, region or country is significantly different.
 - Most lateness comes from the delivery promises. First Class always takes 2 days but promises 1, so every First Class order is late. Second Class promises 2 days but ships as slowly as Standard Class (2-6 days, 4 on average). Same Day orders placed after 12:00 always ship the next day.
-- A simple rule based on the shipping service and the Same Day noon cut-off predicts lateness as well as the machine learning models (test ROC-AUC 0.775 for the rule vs 0.777-0.780 for the models; the differences are not significant).
+- A simple rule based on the shipping service and the Same Day noon cut-off predicts lateness as well as the machine learning models (test ROC-AUC 0.775 for the rule vs 0.777-0.779 for the models; the differences are not significant).
 - Illustrative scenario: a 2-day First Class promise plus a communicated Same Day cut-off would lower the recorded late rate from 57% to 39%, without any operational change.
 
 | Shipping services: volume, late rate and total delay | Promised vs actual shipping days |
