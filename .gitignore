@@ -1,11 +1,12 @@
-# Dataset files (too large for the repository; see data/README.md)
-*.csv
-!results/**/*.csv
+# Raw dataset (too large; see data/README.md)
+DataCoSupplyChainDataset.csv
+DescriptionDataCoSupplyChain.csv
+tokenized_access_logs.csv
 
-# Saved models and intermediate data
+# Rebuilt by the notebooks
+prepared_data/
+models/
 *.joblib
-*.pkl
-*.parquet
 
 # Python and Jupyter clutter
 __pycache__/
