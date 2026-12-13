@@ -1,0 +1,7 @@
+issue,evidence,options,data needed to decide
+First Class is always late,"100% late; always 2 days vs 1-day promise; 9,602 late orders","Promise 2 days, or make First Class really next-day",Cost of faster shipping; customer response to a 2-day promise
+Second Class is not faster than Standard,80% late; same 2-6 day spread as Standard; 42% of all excess days,"Make it really faster, change the promise to 4 days, or merge with Standard",Price difference between services; carrier and route data; costs
+Unstated Same Day cut-off,"48% of Same Day orders placed after 12:00, all late","Show the 12:00 cut-off at checkout, or extend afternoon capacity",Warehouse capacity by hour; cost of a later cut-off
+Standard Class has the most late orders,40% late but 42% of all late orders,"Promise 6 days, or reduce the spread of shipping times","Causes of the 2-6 day spread (carriers, routes, warehouses)"
+Regional bottlenecks,No significant regional difference after controlling for service,No regional investigation needed on current evidence,"Actual delivery dates and route data, to confirm"
+Early-warning system,ML no better than the service + cut-off rule; top-risk orders late by design,Use the simple rule if alerts are wanted; no ML system needed,"Features such as carrier, warehouse load and route, for ML to add value"

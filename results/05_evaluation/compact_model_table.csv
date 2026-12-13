@@ -1,0 +1,6 @@
+shipping_mode,same_day_after_noon,predicted_late_probability,actual_test_late_rate
+Same Day,0,0.000347923980494234,0.0
+Same Day,1,0.9995025424680576,1.0
+First Class,0,0.9999999995479245,1.0
+Second Class,0,0.7999975747518087,0.8033648790746583
+Standard Class,0,0.3994495745972987,0.39674852992044274

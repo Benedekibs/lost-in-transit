@@ -1,0 +1,6 @@
+order_id,order_datetime,shipping_mode,order_hour,market,order_country,gross_value,late,rule_probability,gb_probability
+71870,2017-11-15 02:54:00,Same Day,2,Pacific Asia,China,532.5800171,0,0.0,0.004057749454446204
+71974,2017-11-16 15:20:00,Same Day,15,Pacific Asia,Australia,532.5800171,1,1.0,0.9969153581525596
+71858,2017-11-14 22:42:00,First Class,22,Pacific Asia,India,532.5800171,1,1.0,0.9971451243932693
+72067,2017-11-17 23:55:00,Second Class,23,Pacific Asia,Filipinas,532.5800171,1,0.8001195457262403,0.8094437641905636
+71814,2017-11-14 07:17:00,Standard Class,7,Pacific Asia,China,532.5800171,1,0.3995410703173615,0.41092289786994335

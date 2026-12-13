@@ -1,0 +1,188 @@
+,coefficient
+shipping_mode_First Class,11.69188630202999
+shipping_mode_Same Day,-7.980923146848973
+shipping_mode_Second Class,-0.545173393829575
+shipping_mode_Standard Class,-2.346872023246599
+market_Africa,0.4770224703894556
+market_Europe,0.24521480372008855
+market_LATAM,-0.14968176064065225
+market_Pacific Asia,0.16590084059063373
+market_USCA,0.08046138404487148
+order_region_Canada,-0.07007849417204495
+order_region_Caribbean,0.26748989286286284
+order_region_Central Africa,0.7112657925335648
+order_region_Central America,0.20930723229490003
+order_region_Central Asia,0.38016540734956095
+order_region_East Africa,-0.21796487520967467
+order_region_East of USA,0.038084145321338685
+order_region_Eastern Asia,-0.6267614578552743
+order_region_Eastern Europe,0.1385534051748412
+order_region_North Africa,0.01853581845257146
+order_region_Northern Europe,0.2862245529125414
+order_region_Oceania,-0.3592412342534032
+order_region_South America,-0.626478885798401
+order_region_South Asia,0.3892747959515221
+order_region_South of USA,0.11280767307218978
+order_region_Southeast Asia,0.25321746112531285
+order_region_Southern Africa,0.3012589583523125
+order_region_Southern Europe,-0.34012701289796543
+order_region_US Center,-0.0031237185899488365
+order_region_West Africa,-0.3360732237393472
+order_region_West Asia,0.12924586827294376
+order_region_West of USA,0.002771778413327549
+order_region_Western Europe,0.16056385853068764
+order_country_Afganistán,-0.4970936062069403
+order_country_Alemania,-0.05875083389790388
+order_country_Angola,-0.8980580512988063
+order_country_Arabia Saudí,0.024048277922233362
+order_country_Argelia,-0.2180047687838503
+order_country_Argentina,0.9980290347720241
+order_country_Australia,0.4830537231475639
+order_country_Austria,-0.07254292085220189
+order_country_Bangladés,-0.4799491854898677
+order_country_Benín,-1.501750550135239
+order_country_Bielorrusia,-0.05432597423990594
+order_country_Bolivia,1.0906058666874743
+order_country_Brasil,0.9791100319128775
+order_country_Bulgaria,-0.12427874785975064
+order_country_Bélgica,-0.03931284528861973
+order_country_Camboya,0.04019569701223763
+order_country_Camerún,-1.3070323506405932
+order_country_Canada,-0.07007849417204495
+order_country_Chile,1.0512072248362587
+order_country_China,0.7258246220240351
+order_country_Colombia,0.8176258546271498
+order_country_Corea del Sur,0.8210773804420052
+order_country_Costa de Marfil,0.19059441184015632
+order_country_Cuba,-0.0677953996115877
+order_country_Dinamarca,-0.2859581452930634
+order_country_Ecuador,1.2210104743949237
+order_country_Egipto,-0.19179897741255025
+order_country_El Salvador,0.21361511010691273
+order_country_España,0.3229766960981425
+order_country_Estados Unidos,0.1505398782168942
+order_country_Filipinas,-0.15603751947098976
+order_country_Finlandia,-0.7790660658067677
+order_country_Francia,-0.12740487250445298
+order_country_Ghana,0.37753503083907647
+order_country_Guatemala,0.1155076899197082
+order_country_Haití,0.15405385397497778
+order_country_Honduras,0.17253854807991853
+order_country_Hungría,0.21683892362087118
+order_country_India,-0.3508350063893833
+order_country_Indonesia,-0.19667192929697758
+order_country_Irak,-0.09839257168049008
+order_country_Irlanda,0.05727229602263109
+order_country_Irán,-0.30505364275344476
+order_country_Israel,0.07375790129838738
+order_country_Italia,0.20052043827666427
+order_country_Jamaica,-0.452721319509784
+order_country_Japón,0.6571084295001912
+order_country_Jordania,-0.3428971963993415
+order_country_Kazajistán,-0.02452343606866703
+order_country_Kenia,-0.3231053813009159
+order_country_Kirguistán,-0.4621721532111636
+order_country_Libia,-0.21940394369125615
+order_country_Lituania,-0.24480895623776366
+order_country_Madagascar,-0.10619177458283188
+order_country_Malasia,0.06328886341235948
+order_country_Mali,0.20104420877065218
+order_country_Marruecos,-0.3617239275861829
+order_country_Mozambique,0.6135950951949779
+order_country_Myanmar (Birmania),-0.030470369832065625
+order_country_México,0.18686493669154425
+order_country_Nicaragua,0.1542065391341847
+order_country_Nigeria,-0.0056810244058749446
+order_country_Noruega,0.03104575081235609
+order_country_Nueva Zelanda,0.38097880877136003
+order_country_Níger,0.24784273661458867
+order_country_Pakistán,-0.24716025725763238
+order_country_Panamá,-0.12475681235633236
+order_country_Países Bajos,-0.12942501301918025
+order_country_Perú,0.8962885888427381
+order_country_Polonia,-0.39308562297873745
+order_country_Portugal,0.10797047963978286
+order_country_Reino Unido,-0.3959410879598712
+order_country_República Checa,0.18127229688147614
+order_country_República Democrática del Congo,-0.6326890787137021
+order_country_República Dominicana,0.17787487621695108
+order_country_Rumania,-0.1750422207248711
+order_country_Rusia,-0.13599470629656688
+order_country_Senegal,-0.2819860453011201
+order_country_Singapur,-0.08581905555890687
+order_country_Somalia,0.09384327765961321
+order_country_SudAfrica,-0.6213636185394824
+order_country_Sudán,-0.5746988650916044
+order_country_Suecia,0.026783433341678695
+order_country_Suiza,0.017163697442980814
+order_country_Tailandia,-0.08959862479939422
+order_country_Tanzania,-0.10730341820963639
+order_country_Togo,-0.31269353640625824
+order_country_Turquía,-0.05338251635016102
+order_country_Ucrania,-0.09874497940214007
+order_country_Uganda,0.1935567546683733
+order_country_Uzbekistán,-0.3335921433691719
+order_country_Venezuela,1.1129121208671924
+order_country_Vietnam,-0.20399840422859383
+order_country_Zambia,0.19828220899585364
+order_country_Zimbabue,0.037178268006200506
+order_country_infrequent_sklearn,0.19344534904070057
+customer_segment_Consumer,0.2787592786771685
+customer_segment_Corporate,0.2786809342030479
+customer_segment_Home Office,0.2614775252241944
+main_department_Apparel,0.14220635012802874
+main_department_Fan Shop,0.12606584350394712
+main_department_Fitness,0.23284882388795927
+main_department_Footwear,0.14273347319044538
+main_department_Golf,0.09523109306276019
+main_department_Outdoors,0.07983215433136187
+order_month_1,0.09827015363522766
+order_month_2,0.07899656939074677
+order_month_3,0.08379724116836594
+order_month_4,0.05211566712423991
+order_month_5,0.07631047275894819
+order_month_6,0.11430751913264925
+order_month_7,0.035305165393096964
+order_month_8,0.022988366269394437
+order_month_9,0.09812552417786932
+order_month_10,0.023459308132301793
+order_month_11,0.05426469737964779
+order_month_12,0.08097705354190879
+order_weekday_0,0.1571230129191229
+order_weekday_1,0.12472933402596945
+order_weekday_2,0.10986234789754921
+order_weekday_3,0.09926765953771105
+order_weekday_4,0.09881117722266121
+order_weekday_5,0.1120513939514563
+order_weekday_6,0.117072812549936
+order_hour_0,0.0396765539621756
+order_hour_1,0.03247697578583653
+order_hour_2,0.0155953246790176
+order_hour_3,0.0855147643693074
+order_hour_4,0.010072155588154491
+order_hour_5,0.04011691602689492
+order_hour_6,-0.03940307357228687
+order_hour_7,0.021297329634310722
+order_hour_8,0.052489641369445825
+order_hour_9,0.006537316984315138
+order_hour_10,0.0010244578366669533
+order_hour_11,-0.011082752636933988
+order_hour_12,0.09144924590286983
+order_hour_13,0.06471545716388315
+order_hour_14,0.10453136152809311
+order_hour_15,0.06703825340017708
+order_hour_16,0.048634617953315244
+order_hour_17,0.033551944302537544
+order_hour_18,0.07896318749448389
+order_hour_19,-0.021927578640512174
+order_hour_20,0.03968285291420892
+order_hour_21,-0.002117048394627802
+order_hour_22,0.09321893205497785
+order_hour_23,-0.033139097601894395
+log_gross_value,0.005508493183051023
+item_lines,-0.05648749144466834
+total_units,-0.006724516480016853
+distinct_products,0.061120044843339834
+distinct_categories,-0.014334440255022566
+effective_discount_rate,0.011595665693195633
+same_day_after_noon,12.234997398428032

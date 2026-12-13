@@ -1,0 +1,54 @@
+column,role,reason
+Late_delivery_risk,target,Outcome to be predicted
+Category Name,predictor,"Product category, aggregated per order"
+Customer Segment,predictor,Customer type known at placement
+Department Name,predictor,"Department, aggregated per order"
+Market,predictor,Destination market
+Order Country,predictor,Destination country
+Order Item Discount,predictor,"Discount, aggregated per order"
+Order Item Discount Rate,predictor,"Discount rate, aggregated per order"
+Order Item Quantity,predictor,"Quantity, aggregated per order"
+Order Region,predictor,Destination region
+Sales,predictor,"Gross value, aggregated per order"
+Shipping Mode,predictor,Service level chosen at checkout
+order date (DateOrders),predictor,"Source of calendar features (month, weekday, hour)"
+Days for shipping (real),leakage,Actual duration known only after shipping
+Delivery Status,leakage,Encodes the outcome directly
+Order Status,leakage,Processing status recorded after placement
+Type,leakage,One-to-one mapping to order status
+shipping date (DateOrders),leakage,Actual shipping time known only after shipping
+Order City,descriptive,Very high cardinality; used only for descriptive analysis
+Order Item Cardprod Id,descriptive,Product identifier
+Order Item Product Price,descriptive,Unit price; reflected in sales
+Order Item Profit Ratio,descriptive,Profit is realised after fulfilment
+Order Item Total,descriptive,Net value; derived from sales and discount
+Order Profit Per Order,descriptive,Profit is realised after fulfilment
+Order State,descriptive,Very high cardinality; used only for descriptive analysis
+Product Name,descriptive,High cardinality; product changes over time
+Customer Id,identifier,Customer key (checked for repeat customers across periods)
+Order Id,identifier,Order key used for aggregation
+Order Item Id,identifier,Item key
+Benefit per order,redundant,Identical to Order Profit Per Order
+Category Id,redundant,Code for Category Name
+Days for shipment (scheduled),redundant,Determined by shipping mode
+Department Id,redundant,Code for Department Name
+Order Customer Id,redundant,Identical to Customer Id
+Product Card Id,redundant,Identical to Order Item Cardprod Id
+Product Category Id,redundant,Identical to Category Id
+Product Price,redundant,Identical to Order Item Product Price
+Sales per customer,redundant,Identical to Order Item Total
+Customer City,excluded,"Store location, not destination"
+Customer Country,excluded,Store location; only two values
+Customer Email,excluded,Personal data; masked
+Customer Fname,excluded,Personal data
+Customer Lname,excluded,Personal data
+Customer Password,excluded,Sensitive; masked
+Customer State,excluded,"Store location, not destination"
+Customer Street,excluded,Personal data
+Customer Zipcode,excluded,Personal location detail
+Latitude,excluded,"Store location, not destination"
+Longitude,excluded,"Store location, not destination"
+Order Zipcode,excluded,86% missing
+Product Description,excluded,100% missing
+Product Image,excluded,URL
+Product Status,excluded,Constant

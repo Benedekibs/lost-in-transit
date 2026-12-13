@@ -1,0 +1,72 @@
+model,params,mean_test_score,std_test_score
+Logistic regression (all features),{'model__C': 0.01},-0.5474333214959619,0.004822948224497264
+Logistic regression (all features),{'model__C': 0.1},-0.5389830318338125,0.0010956238987216355
+Logistic regression (all features),{'model__C': 1.0},-0.5550233762882462,0.025304993992393745
+Logistic regression (all features),{'model__C': 10.0},-0.566251961224157,0.04321143769923426
+Logistic regression (all features),{'model__C': 100.0},-0.5732375005930442,0.05480003296218098
+Random forest (all features),"{'model__min_samples_leaf': 20, 'model__max_features': 0.5, 'model__max_depth': None}",-0.5072351315923768,0.0028450659780999677
+Random forest (all features),"{'model__min_samples_leaf': 100, 'model__max_features': 0.5, 'model__max_depth': 10}",-0.5169425631542989,0.008801006107250152
+Random forest (all features),"{'model__min_samples_leaf': 5, 'model__max_features': 'sqrt', 'model__max_depth': None}",-0.5325607198166595,0.006134557390725605
+Random forest (all features),"{'model__min_samples_leaf': 20, 'model__max_features': 'sqrt', 'model__max_depth': 14}",-0.5411145562055923,0.0079885874240892
+Random forest (all features),"{'model__min_samples_leaf': 5, 'model__max_features': 'sqrt', 'model__max_depth': 10}",-0.5404079477880165,0.0032348683103758484
+Random forest (all features),"{'model__min_samples_leaf': 20, 'model__max_features': 'sqrt', 'model__max_depth': 10}",-0.5449152765461118,0.005797220009540899
+Random forest (all features),"{'model__min_samples_leaf': 50, 'model__max_features': 0.5, 'model__max_depth': None}",-0.5114100622523369,0.005026049198038354
+Random forest (all features),"{'model__min_samples_leaf': 20, 'model__max_features': 'sqrt', 'model__max_depth': None}",-0.5399107289697704,0.007838671946942426
+Random forest (all features),"{'model__min_samples_leaf': 5, 'model__max_features': 0.5, 'model__max_depth': 10}",-0.5043847333577621,0.0020605292249426745
+Random forest (all features),"{'model__min_samples_leaf': 5, 'model__max_features': 'sqrt', 'model__max_depth': 6}",-0.566355666828563,0.00256749344285829
+Gradient boosting (all features),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 400, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.5064145550676118,0.0029860501662296183
+Gradient boosting (all features),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.5094969179426079,0.002547259529830151
+Gradient boosting (all features),"{'model__min_samples_leaf': 50, 'model__max_leaf_nodes': 15, 'model__max_iter': 400, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.5076798761364907,0.0027205742955503463
+Gradient boosting (all features),"{'model__min_samples_leaf': 50, 'model__max_leaf_nodes': 31, 'model__max_iter': 100, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.0}",-0.5094317509483166,0.002157170266099745
+Gradient boosting (all features),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.1, 'model__l2_regularization': 0.1}",-0.5068885918636662,0.0033669060191138934
+Gradient boosting (all features),"{'model__min_samples_leaf': 100, 'model__max_leaf_nodes': 15, 'model__max_iter': 200, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.5063711122387421,0.003114958630161088
+Gradient boosting (all features),"{'model__min_samples_leaf': 200, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.03, 'model__l2_regularization': 1.0}",-0.5099091967006888,0.0019300449425155653
+Gradient boosting (all features),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 15, 'model__max_iter': 200, 'model__learning_rate': 0.1, 'model__l2_regularization': 0.1}",-0.5106389117318226,0.003030069569871798
+Gradient boosting (all features),"{'model__min_samples_leaf': 100, 'model__max_leaf_nodes': 8, 'model__max_iter': 200, 'model__learning_rate': 0.05, 'model__l2_regularization': 1.0}",-0.5065514299439389,0.00250086943546912
+Gradient boosting (all features),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.05, 'model__l2_regularization': 0.1}",-0.5065391507380237,0.0030621478448064816
+Gradient boosting (all features),"{'model__min_samples_leaf': 200, 'model__max_leaf_nodes': 31, 'model__max_iter': 400, 'model__learning_rate': 0.05, 'model__l2_regularization': 0.1}",-0.5140008649251333,0.008565228574059681
+Gradient boosting (all features),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 31, 'model__max_iter': 200, 'model__learning_rate': 0.05, 'model__l2_regularization': 0.1}",-0.5112060731059742,0.002494147025558922
+Logistic regression (all features + cut-off flag),{'model__C': 0.01},-0.5351610113549593,0.009227027579745743
+Logistic regression (all features + cut-off flag),{'model__C': 0.1},-0.5100536706977096,0.0044021992824214
+Logistic regression (all features + cut-off flag),{'model__C': 1.0},-0.5087678517541763,0.0074759966887589695
+Logistic regression (all features + cut-off flag),{'model__C': 10.0},-0.5087347259075894,0.006506660978301685
+Logistic regression (all features + cut-off flag),{'model__C': 100.0},-0.5624278413710462,0.09599036473261566
+Random forest (all features + cut-off flag),"{'model__min_samples_leaf': 20, 'model__max_features': 0.5, 'model__max_depth': None}",-0.5053658736279992,0.0021777579279104666
+Random forest (all features + cut-off flag),"{'model__min_samples_leaf': 100, 'model__max_features': 0.5, 'model__max_depth': 10}",-0.5122075078902926,0.007791245755456942
+Random forest (all features + cut-off flag),"{'model__min_samples_leaf': 5, 'model__max_features': 'sqrt', 'model__max_depth': None}",-0.5192626953344245,0.004195698434407347
+Random forest (all features + cut-off flag),"{'model__min_samples_leaf': 20, 'model__max_features': 'sqrt', 'model__max_depth': 14}",-0.5255325326576052,0.005683927062705082
+Random forest (all features + cut-off flag),"{'model__min_samples_leaf': 5, 'model__max_features': 'sqrt', 'model__max_depth': 10}",-0.5262108032468639,0.0030241529342638594
+Random forest (all features + cut-off flag),"{'model__min_samples_leaf': 20, 'model__max_features': 'sqrt', 'model__max_depth': 10}",-0.5303960550830865,0.004467828571591895
+Random forest (all features + cut-off flag),"{'model__min_samples_leaf': 50, 'model__max_features': 0.5, 'model__max_depth': None}",-0.5075007361165849,0.0035286553900658033
+Random forest (all features + cut-off flag),"{'model__min_samples_leaf': 20, 'model__max_features': 'sqrt', 'model__max_depth': None}",-0.5254515073661044,0.006093673936124055
+Random forest (all features + cut-off flag),"{'model__min_samples_leaf': 5, 'model__max_features': 0.5, 'model__max_depth': 10}",-0.5030465251487929,0.0015973302780879612
+Random forest (all features + cut-off flag),"{'model__min_samples_leaf': 5, 'model__max_features': 'sqrt', 'model__max_depth': 6}",-0.552919253651196,0.0024821717720383565
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 400, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.5030274291193892,0.0021388862316832407
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.5048242090062449,0.00183876545968277
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 50, 'model__max_leaf_nodes': 15, 'model__max_iter': 400, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.5054756960617307,0.002132647127288142
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 50, 'model__max_leaf_nodes': 31, 'model__max_iter': 100, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.0}",-0.5069739479518958,0.001660979278462467
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.1, 'model__l2_regularization': 0.1}",-0.5031949699592281,0.002360738993895448
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 100, 'model__max_leaf_nodes': 15, 'model__max_iter': 200, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.5038767090113112,0.00227421316211363
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 200, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.03, 'model__l2_regularization': 1.0}",-0.5048999690552564,0.0019085708821731367
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 15, 'model__max_iter': 200, 'model__learning_rate': 0.1, 'model__l2_regularization': 0.1}",-0.50750274225103,0.002710646833867016
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 100, 'model__max_leaf_nodes': 8, 'model__max_iter': 200, 'model__learning_rate': 0.05, 'model__l2_regularization': 1.0}",-0.5030057019544654,0.0017009416084874437
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.05, 'model__l2_regularization': 0.1}",-0.5021730822780767,0.002401893572219196
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 200, 'model__max_leaf_nodes': 31, 'model__max_iter': 400, 'model__learning_rate': 0.05, 'model__l2_regularization': 0.1}",-0.5114309542740493,0.008755216069654983
+Gradient boosting (all features + cut-off flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 31, 'model__max_iter': 200, 'model__learning_rate': 0.05, 'model__l2_regularization': 0.1}",-0.5083534744642563,0.0027408548019174964
+Logistic regression (compact: service + flag),{'model__C': 0.01},-0.5351900465637374,0.009522814038037621
+Logistic regression (compact: service + flag),{'model__C': 0.1},-0.5080132204884433,0.0040974663240311545
+Logistic regression (compact: service + flag),{'model__C': 1.0},-0.5004433991393932,0.001967847809157166
+Logistic regression (compact: service + flag),{'model__C': 10.0},-0.4991633972103676,0.0018644948766731804
+Logistic regression (compact: service + flag),{'model__C': 100.0},-0.49891928618192544,0.0018399561936436944
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 400, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.4990893048041656,0.001851632865971998
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.503647398301933,0.0017257324019169234
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 50, 'model__max_leaf_nodes': 15, 'model__max_iter': 400, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.4990893048041656,0.001851632865971998
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 50, 'model__max_leaf_nodes': 31, 'model__max_iter': 100, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.0}",-0.5036262782237375,0.0017260454214357377
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.1, 'model__l2_regularization': 0.1}",-0.49907977307000356,0.0018461009923643845
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 100, 'model__max_leaf_nodes': 15, 'model__max_iter': 200, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",-0.4991919636556587,0.0018319356113320813
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 200, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.03, 'model__l2_regularization': 1.0}",-0.503830293622561,0.0017263753085727661
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 15, 'model__max_iter': 200, 'model__learning_rate': 0.1, 'model__l2_regularization': 0.1}",-0.4990774238925078,0.001846060553064412
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 100, 'model__max_leaf_nodes': 8, 'model__max_iter': 200, 'model__learning_rate': 0.05, 'model__l2_regularization': 1.0}",-0.4990777729953427,0.0018472757778878405
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 8, 'model__max_iter': 100, 'model__learning_rate': 0.05, 'model__l2_regularization': 0.1}",-0.4995524488010585,0.0018201035804530877
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 200, 'model__max_leaf_nodes': 31, 'model__max_iter': 400, 'model__learning_rate': 0.05, 'model__l2_regularization': 0.1}",-0.4990850044006762,0.0018470707973289255
+Gradient boosting (compact: service + flag),"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 31, 'model__max_iter': 200, 'model__learning_rate': 0.05, 'model__l2_regularization': 0.1}",-0.49908714396490783,0.0018470508665094

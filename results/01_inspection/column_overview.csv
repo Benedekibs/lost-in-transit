@@ -1,0 +1,54 @@
+,group,dtype,missing,missing_pct,unique
+Customer Lname,Customer,object,8,0.0,1109
+Customer Zipcode,Customer,float64,3,0.0,995
+Customer City,Customer,object,0,0.0,563
+Customer Country,Customer,object,0,0.0,2
+Customer Email,Customer,object,0,0.0,1
+Customer Fname,Customer,object,0,0.0,782
+Customer Id,Customer,int64,0,0.0,20652
+Customer Password,Customer,object,0,0.0,1
+Customer Segment,Customer,object,0,0.0,3
+Customer State,Customer,object,0,0.0,46
+Customer Street,Customer,object,0,0.0,7458
+Latitude,Customer,float64,0,0.0,11250
+Longitude,Customer,float64,0,0.0,4487
+Order Zipcode,Destination geography,float64,155679,86.2,609
+Market,Destination geography,object,0,0.0,5
+Order City,Destination geography,object,0,0.0,3597
+Order Country,Destination geography,object,0,0.0,164
+Order Region,Destination geography,object,0,0.0,23
+Order State,Destination geography,object,0,0.0,1089
+Benefit per order,Financial,float64,0,0.0,21998
+Sales per customer,Financial,float64,0,0.0,2927
+Order Item Discount,Financial,float64,0,0.0,1017
+Order Item Discount Rate,Financial,float64,0,0.0,18
+Order Item Product Price,Financial,float64,0,0.0,75
+Order Item Profit Ratio,Financial,float64,0,0.0,162
+Order Item Quantity,Financial,int64,0,0.0,5
+Sales,Financial,float64,0,0.0,193
+Order Item Total,Financial,float64,0,0.0,2927
+Order Profit Per Order,Financial,float64,0,0.0,21998
+Order Customer Id,Order identifiers and time,int64,0,0.0,20652
+order date (DateOrders),Order identifiers and time,object,0,0.0,65752
+Order Id,Order identifiers and time,int64,0,0.0,65752
+Order Item Id,Order identifiers and time,int64,0,0.0,180519
+Product Description,Product,float64,180519,100.0,0
+Category Id,Product,int64,0,0.0,51
+Category Name,Product,object,0,0.0,50
+Department Id,Product,int64,0,0.0,11
+Department Name,Product,object,0,0.0,11
+Order Item Cardprod Id,Product,int64,0,0.0,118
+Product Card Id,Product,int64,0,0.0,118
+Product Category Id,Product,int64,0,0.0,51
+Product Image,Product,object,0,0.0,118
+Product Name,Product,object,0,0.0,118
+Product Price,Product,float64,0,0.0,75
+Product Status,Product,int64,0,0.0,1
+Days for shipping (real),Shipping outcome,int64,0,0.0,7
+Delivery Status,Shipping outcome,object,0,0.0,4
+Late_delivery_risk,Shipping outcome,int64,0,0.0,2
+shipping date (DateOrders),Shipping outcome,object,0,0.0,63701
+Days for shipment (scheduled),Shipping plan,int64,0,0.0,4
+Shipping Mode,Shipping plan,object,0,0.0,4
+Type,Transaction,object,0,0.0,4
+Order Status,Transaction,object,0,0.0,9

@@ -1,0 +1,7 @@
+,Same Day,Second Class,Standard Class
+Logistic regression (all features),0.973683851888194,0.5010310442269825,0.5082392911172281
+Random forest (all features),1.0,0.5027228865253643,0.5105458534939498
+Gradient boosting (all features),1.0,0.4939888959359258,0.5119257777039379
+Logistic regression (all features + cut-off flag),1.0,0.49640877832051034,0.5145782207522548
+Random forest (all features + cut-off flag),1.0,0.49848580944443155,0.5038275590595364
+Gradient boosting (all features + cut-off flag),1.0,0.48442558716391443,0.5110366490792657
